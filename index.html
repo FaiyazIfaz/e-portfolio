@@ -25,6 +25,8 @@
 
 <main id="top">
 <section class="hero">
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="hero-text">
   <h1><span>Faiyaz</span><span>Ifaz</span></h1>
   <p class="lead">Full-stack developer who builds secure React and Firebase apps, wires in LLM APIs, and trains models when the data calls for it.</p>
   <div class="boxes" aria-label="Highlights">
@@ -35,6 +37,7 @@
   <div class="cta">
     <a class="btn solid" href="#contact">Hire me</a>
     <a class="btn" href="assets/Mohammed_Fahmid_Faiyaz_Ifaz_CV.pdf" download>Download CV</a>
+  </div>
   </div>
 </section>
 
@@ -105,6 +108,7 @@
   </div>
 </section>
 
+<div class="band" aria-hidden="true"></div>
 <section class="sec dark edu">
   <h2>Education</h2>
   <ul>
@@ -118,7 +122,7 @@
   <h2>Let's talk</h2>
   <p class="note">I reply within a day. Prefer email? <a href="mailto:fahmidfaiyazifaz@yahoo.com">fahmidfaiyazifaz@yahoo.com</a></p>
   <form id="form" action="https://api.web3forms.com/submit" method="post">
-    <input type="hidden" name="access_key" value="51a7091c-9c93-4625-8597-5fcb96f6ec4c">
+    <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
     <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
     <label>Name<input name="name" required autocomplete="name"></label>
     <label>Email<input type="email" name="email" required autocomplete="email"></label>
@@ -133,6 +137,8 @@
   <span>Mohammed Fahmid Faiyaz Ifaz</span>
   <span><a href="https://github.com/FaiyazIfaz">GitHub</a> <a href="https://linkedin.com/in/faiyaz-i-58a99bb5">LinkedIn</a></span>
 </footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/scene.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>
