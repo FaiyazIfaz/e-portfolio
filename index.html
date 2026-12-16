@@ -1,1143 +1,138 @@
 <!DOCTYPE html>
-<html>
-	<head>
-		<meta charset="utf-8">
-		<meta http-equiv="X-UA-Compatible" content="IE=edge">
-		<meta name="viewport" content="width=device-width, initial-scale=1">		
-		
-		<title>E-Portfolio</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faiyaz Ifaz | Full-Stack Developer</title>
+<meta name="description" content="Full-stack developer working with React, Node.js and Firebase, with machine learning experience. Computer Engineering graduate based in Chattogram, available on US Eastern hours.">
+<meta property="og:title" content="Faiyaz Ifaz | Full-Stack Developer">
+<meta property="og:description" content="React, Node.js, Firebase and applied machine learning. Available 9 AM to 5 PM EST.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23B5432E'/><path d='M6 10h20M6 16h20M6 22h20' stroke='%23EDEFE9' stroke-width='2'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Public+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to projects</a>
+<header class="nav">
+  <a class="brand" href="#top">Faiyaz Ifaz</a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a><a href="#experience">Experience</a><a href="#stack">Stack</a><a href="#contact">Contact</a>
+  </nav>
+</header>
 
-		<link rel='stylesheet' type='text/css' href='bootstrap/css/bootstrap.min.css' >
-		<link rel='stylesheet' type='text/css' href='css/linea.css' >
-		<link rel='stylesheet' type='text/css' href='css/ionicons.min.css' >
-		<link rel='stylesheet' type='text/css' href='css/owl.carousel.css' >
-		<link rel='stylesheet' type='text/css' href='css/magnific-popup.css' >
-		<link rel='stylesheet' type='text/css' href='css/style.css' >
-		
-	</head>
-	<body>
+<main id="top">
+<section class="hero">
+  <h1><span>Faiyaz</span><span>Ifaz</span></h1>
+  <p class="lead">Full-stack developer who builds secure React and Firebase apps, wires in LLM APIs, and trains models when the data calls for it.</p>
+  <div class="boxes" aria-label="Highlights">
+    <div class="box red"><b>React + Firebase</b><span>Auth, Functions, Firestore, Hosting</span></div>
+    <div class="box teal"><b>ML intern at FlyRank</b><span>Search ranking models, Jun to Oct 2026</span></div>
+    <div class="box gold"><b>Works 9 to 5 EST</b><span>Monday to Friday, remote from Chattogram</span></div>
+  </div>
+  <div class="cta">
+    <a class="btn solid" href="#contact">Hire me</a>
+    <a class="btn" href="assets/Mohammed_Fahmid_Faiyaz_Ifaz_CV.pdf" download>Download CV</a>
+  </div>
+</section>
 
-		<div id='preloader' >
-			<div class='loader' ></div>
-			<div class='left' ></div>
-			<div class='right' ></div>
-		</div>
-		
-		
-		<div class='main-content' >
+<section id="work" class="sec">
+  <h2>Selected work</h2>
+  <p class="note">Open a project for details and the code.</p>
+  <div class="projects">
+    <details>
+      <summary><span class="pname">Therapy365</span><span class="ptag">Laravel, PHP, MySQL</span></summary>
+      <div class="pbody">
+        <p>A therapy platform with user profiles, profile updates and a relational database behind it, plus a services and policy section.</p>
+        <a href="https://github.com/FaiyazIfaz/Therapy365">View on GitHub</a>
+      </div>
+    </details>
+    <details>
+      <summary><span class="pname">TournamentHosting</span><span class="ptag">Flutter, Dart</span></summary>
+      <div class="pbody">
+        <p>A tournament hosting app for Android, iOS and web, built with Flutter in an MVVM architecture with its own backend service.</p>
+        <a href="https://github.com/FaiyazIfaz/TournamentHosting">View on GitHub</a>
+      </div>
+    </details>
+    <details>
+      <summary><span class="pname">MBIP Environmental App</span><span class="ptag">Java, Spring MVC</span></summary>
+      <div class="pbody">
+        <p>A web application for MBIP that helps promote and sustain the environment, built on Spring MVC.</p>
+        <a href="https://github.com/FaiyazIfaz/MBIP">View on GitHub</a>
+      </div>
+    </details>
+    <details>
+      <summary><span class="pname">Bachelor thesis: image detection</span><span class="ptag">Research, Python</span></summary>
+      <div class="pbody">
+        <p>Compared R-CNN, Faster R-CNN, YOLO and SSD on accuracy and speed to show which suits which use case. Universiti Teknologi Malaysia.</p>
+      </div>
+    </details>
+  </div>
+</section>
 
-			<div class='page-border border-left' ></div>
-			<div class='page-border border-right' ></div>
-			<div class='page-border border-top' ></div>
-			<div class='page-border border-bottom' ></div>
-			
-			<a href='#' class='menu-btn' >
-				<span class='lines' >
-					<span class='l1' ></span>
-					<span class='l2' ></span>
-					<span class='l3' ></span>
-				</span>
-			</a>
-			
-			<div class='menu' >
-				<div class='inner' >
-					<ul class='menu-items' >
-						
-						<li>
-							<a href='#' class='section-toggle' data-section='intro' >
-								Home
-							</a>
-						</li>
-						
-						<li>
-							<a href='#about' class='section-toggle' data-section='about' >
-								About
-							</a>
-						</li>
-						
-						<li>
-							<a href='#resume' class='section-toggle' data-section='resume' >
-								Resume
-							</a>
-						</li>
-						
-						<li>
-							<a href='#portfolio' class='section-toggle' data-section='portfolio' >
-								Portfolio
-							</a>
-						</li>
-						
-						
-						<li>
-							<a href='#contact' class='section-toggle' data-section='contact' >
-								Contact
-							</a>
-						</li>
-						
-						
-					</ul>
-				</div>
-			</div>
-			
-			<div class='animation-block' ></div>
-			
+<section id="experience" class="sec dark">
+  <h2>Experience</h2>
+  <ol class="timeline">
+    <li>
+      <time>Jun to Oct 2026</time>
+      <h3>Machine Learning Engineer Intern, FlyRank</h3>
+      <p>Built an end-to-end pipeline on anonymized Google search data: cleaning, feature engineering, a rule-based baseline, then logistic regression, decision tree and random forest models checked on held-out clients. Judged results with Precision@K and wrote explainable reports. Used Python, Jupyter/Colab and DuckDB.</p>
+    </li>
+    <li>
+      <time>Oct 2024 to Feb 2025</time>
+      <h3>Software Developer Intern, 3S Softwares Ltd.</h3>
+      <p>Shipped new features for client web applications inside a professional team in Chattogram.</p>
+    </li>
+    <li>
+      <time>Ongoing</time>
+      <h3>Full-stack projects</h3>
+      <p>React and Vite front ends on Node.js and Firebase. Firestore models designed for fast queries, with encryption, role-based access and audit logs. OpenAI, Anthropic and Gemini APIs routed through OpenRouter.</p>
+    </li>
+  </ol>
+</section>
 
-			<div class='sections' >
-				
+<section id="stack" class="sec">
+  <h2>Stack</h2>
+  <div class="wall">
+    <div class="c red"><h3>Web</h3><p>React, Vite, Node.js, JavaScript, HTML5, CSS3, REST APIs</p></div>
+    <div class="c teal"><h3>Firebase</h3><p>Auth, Cloud Functions, Storage, Hosting, Firestore</p></div>
+    <div class="c gold"><h3>AI</h3><p>OpenAI, Anthropic and Gemini APIs, OpenRouter, Cursor, Claude Code, Copilot</p></div>
+    <div class="c steel"><h3>Security</h3><p>Encryption, access control, audit logs, HIPAA practices</p></div>
+    <div class="c red"><h3>Data and ML</h3><p>Python, DuckDB, Jupyter, scikit-learn style modeling</p></div>
+    <div class="c teal"><h3>Other</h3><p>Dart and Flutter, Java and Spring MVC, Git, CI/CD, Agile</p></div>
+  </div>
+</section>
 
-				<section id='intro' class='section section-main active' >
-					
-					<div class='container-fluid' >
-						
-						<div class='v-align' >
-							<div class='inner' >
-								<div class='intro-text' >
-									
-									<h1>I'm Faiyaz Ifaz</h1>
-									
-									<p>
-										A Full-Stack Developer and Professional Problem Solver
-									</p>
-									
-									<div class='intro-btns' >
-										
-										<a href='#about' class='btn-custom section-toggle' data-section='about' >
-											Discover More
-										</a>
-										
-										<a href='#contact' class='btn-custom section-toggle' data-section='contact' >
-											Hire Me
-										</a>
-										
-									</div>
-									
-								</div>
-							</div>
-							
-						</div>
-						
-					</div>
-				
-				</section>
-				
-				
-				<section id='about' class='section about-section border-d' >
-					
-					<div class='section-block about-block' >
-						<div class='container-fluid' >
-							
-							<div class='section-header' >
-								<h2>
-									I'm a <strong class='color' >Programmer</strong>
-								</h2>
-							</div>
-							
-							<div class='row' >
-								
-								<div class='col-md-4' >
-									
-									<ul class='info-list' >
-										
-										<li>
-											<strong>Name:</strong>
-											<span>Mohammed Fahmid Faiyaz Ifaz</span>
-										</li>
-										
-										<li>
-											<strong>Job:</strong>
-											<span>Freelancer</span>
-										</li>
-										
-										<li>
-											<strong>Age:</strong>
-											<span>24 Years</span>
-										</li>
-										
-										<li>
-											<strong>Residence:</strong>
-											<span>Malaysia</span>
-										</li>
-										
-										<li>
-											<strong>Hometown:</strong>
-											<span>Chittagong, Bangladesh</span>
-										</li>
-										
-										
-										
-									</ul>
-									
-								</div>
-								
-								<div class='col-md-8' >
-								
-									<div class='about-text' >
-										<p>
-										     
-										</p>
-										
-										<p>I am a full stack developer skilled in programming, WordPress, and database management. I create efficient, user-friendly web applications using languages like Python and Java, and build dynamic websites with WordPress. My expertise in SQL and NoSQL databases ensures secure and organized data management, supporting robust and scalable applications. I am dedicated to leveraging Designnology for innovative solutions and optimal performance.
-										</p>
-										
-									</div>
-									
-									<div class='about-btns' >
-										
-										<a href='#' class='btn-custom btn-color' >
-											Download Resume
-										</a>
-										
-										<a href='#' class='btn-custom btn-color' >
-											Hire Me
-										</a>
-										
-									</div>
-									
-								</div>
-								
-							</div>
-							
-						</div>
-					</div>
-					
-					<div class='section-block services-block' >
-						
-						<div class='container-fluid' >
-							
-							<div class='section-header' >
-								
-								<h2>My <strong class='color' >Services</strong></h2>
-								
-							</div>
-							
-							
-							
-							<div class='row' >
-								
-								<div class='col-md-4' >
-									<div class='service' >
-										
-										<div class='icon' >
-											<i class='icon-basic-photo' ></i>
-										</div>
-										
-										<div class='content' >
-											
-											<h4>Database Management</h4>
-											
-											<p>Database management uses software to store, organize, and manipulate data. It ensures data integrity, security, and accessibility. Key systems include SQL and NoSQL databases. Effective management is crucial for data-driven decision-making and business operations.
-											</p>
-											
-										</div>
-										
-									</div>
-								</div>
-								
-								<div class='col-md-4' >
-									<div class='service' >
-										
-										<div class='icon' >
-											<i class='icon-basic-keyboard' ></i> 
-										</div>
-										
-										<div class='content' >
-											
-											<h4>Programming</h4>
-											
-											<p>Programming is the process of writing instructions for computers to perform tasks. Using languages like Python and Java, programmers create software, websites, and systems. It involves logic and problem-solving, essential for Designnology and innovation in fields like AI and automation.
-											</p>
-											
-										</div>
-										
-									</div>
-								</div>
-								
-								<div class='col-md-4' >
-									<div class='service' >
-										
-										<div class='icon' >
-											<i class='ion-social-wordpress-outline' ></i>
-										</div>
-										
-										<div class='content' >
-											
-											<h4>WordPress</h4>
-											
-											<p>WordPress is a popular, user-friendly content management system for building and managing websites. It offers customizable themes and plugins, suitable for everything from blogs to e-commerce sites, and powers over 40% of all websites.
-											</p>
-											
-										</div>
-										
-									</div>
-								</div>
-								
-								
-								
-							</div>
-							
-							
-						</div>
-						
-					</div>
-					
-					<div class='section-block skills-block' >
-						<div class='container-fluid' >
-							
-							<div class='section-header' >
-								
-								<h2>
-									My <strong class='color' >Skills</strong>
-								</h2>
-								
-							</div>
-							
-							<div class='row' >
-								
-								<div class='col-md-6' >
-									
-									<div class='skill' >
-										
-										<h4>HTML/CSS</h4>
-										
-										<div class='bar' >
-											<div class='percent' style='width:85%;' ></div>
-										</div>
-										
-									</div>
-									
-									
-									<div class='skill' >
-										
-										<h4>php</h4>
-										
-										<div class='bar' >
-											<div class='percent' style='width:90%;' ></div>
-										</div>
-										
-									</div>
-									
-									
-									<div class='skill' >
-										
-										<h4>jQuery</h4>
-										
-										<div class='bar' >
-											<div class='percent' style='width:75%;' ></div>
-										</div>
-										
-									</div>
-									
-								</div>
-								
-								<div class='col-md-6' >
-									
-									<div class='skill' >
-										
-										<h4>JavaScript</h4>
-										
-										<div class='bar' >
-											<div class='percent' style='width:85%;' ></div>
-										</div>
-										
-									</div>
-									
-									
-									<div class='skill' >
-										
-										<h4>WordPress</h4>
-										
-										<div class='bar' >
-											<div class='percent' style='width:90%;' ></div>
-										</div>
-										
-									</div>
-									
-									
-									<div class='skill' >
-										
-										<h4>SEO</h4>
-										
-										<div class='bar' >
-											<div class='percent' style='width:75%;' ></div>
-										</div>
-										
-									</div>
-									
-								</div>
-								
-							</div>
-							
-							
-						</div>
-					</div>
-					
-					<div class='section-block pricing-block' >
-						
-						<div class='section-header' >
-							<h2>My <strong class='color' >Pricing</strong></h2>
-						</div>
-						
-						
-						<div class='row' >
-							
-							<div class='col-md-4' >
-								
-								<div class='p-table' >
-									
-									<div class='header' >
-										
-										<h4>Basic</h4>
-										
-										<div class='price' >
-											<span class='currency' >$</span>
-											<span class='amount' >19</span>
-											<span class='period' >/HR</span>
-										</div>
-										
-										
-									</div>
-									
-									<ul class='items' >
-										<li>
-											App Designing
-										</li>
-										<li>
-											App Development
-										</li>
-										<li>
-											Web Development
-										</li>
-									</ul>
-									
-									<a href='#' class='btn-custom btn-color' >
-										Choose This
-									</a>
-									
-								</div>
-								
-							</div>
-							
-							<div class='col-md-4' >
-								
-								<div class='p-table' >
-									
-									<div class='header' >
-										
-										<h4>Pro</h4>
-										
-										<div class='price' >
-											<span class='currency' >$</span>
-											<span class='amount' >29</span>
-											<span class='period' >/HR</span>
-										</div>
-										
-										
-									</div>
-									
-									<ul class='items' >
-										<li>
-											App Designing
-										</li>
-										<li>
-											App Development
-										</li>
-										<li>
-											Web Development
-										</li>
-									</ul>
-									
-									<a href='#' class='btn-custom btn-color' >
-										Choose This
-									</a>
-									
-								</div>
-								
-							</div>
-							
-							<div class='col-md-4' >
-								
-								<div class='p-table' >
-									
-									<div class='header' >
-										
-										<h4>Gold</h4>
-										
-										<div class='price' >
-											<span class='currency' >$</span>
-											<span class='amount' >39</span>
-											<span class='period' >/HR</span>
-										</div>
-										
-										
-									</div>
-									
-									<ul class='items' >
-										<li>
-											App Designing
-										</li>
-										<li>
-											App Development
-										</li>
-										<li>
-											Web Development
-										</li>
-									</ul>
-									
-									<a href='#' class='btn-custom btn-color' >
-										Choose This
-									</a>
-									
-								</div>
-								
-							</div>
-							
-							
-						</div>
-						
-						
-					</div>
-					
-				</section>
-				
+<section class="sec dark edu">
+  <h2>Education</h2>
+  <ul>
+    <li><b>Bachelor of Computer Engineering (Software)</b>Universiti Teknologi Malaysia, 2025. CGPA 3.23 / 4.00</li>
+    <li><b>Higher Secondary Certificate</b>Chittagong Cantonment Public College, 2018. GPA 4.67 / 5.00</li>
+    <li><b>Secondary School Certificate</b>Bangladesh Elementary School, 2016. GPA 5.00 / 5.00</li>
+  </ul>
+</section>
 
-				<section id='resume' class='section resume-section border-d' >
-					
-					<div class='section-block timeline-block' >
-						
-						<div class='container-fluid' >
-							
-							<div class='section-header' >
-								
-								<h2>My <strong class='color' >Education</strong></h2>
-								
-							</div>
-							
-							<ul class='timeline' >
-								
-								<li>
-									
-									<div class='timeline-content' >
-										
-										<h4>Universiti Teknologi Malaysia</h4>
-										
-										<em>
-											<span>Bachelor's Degree</span>
-											<span>2019-2024</span>
-										</em>
-																				
-									</div>
-									
-								</li>
-								
-								<li>
-									
-									<div class='timeline-content' >
-										
-										<h4>Chittagong Cantonment Public College</h4>
-										
-										<em>
-											<span>Higher Secondary Certificate</span>
-											<span>2017-2018</span>
-										</em>
-										
-										
-									</div>
-									
-								</li>
-								
-								<li>
-									
-									<div class='timeline-content' >
-										
-										<h4>Bangladesh Elementary School</h4>
-										
-										<em>
-											<span>Secondary School Certificate</span>
-											<span>2014-2016</span>
-										</em>
-										
-										
-									</div>
-									
-								</li>
-								
-								
-								
-							</ul>
-							
-						</div>
-						
-					</div>
-					
-					<div class='section-block timeline-block' >
-						
-						<div class='container-fluid' >
-							
-							<div class='section-header' >
-								
-								<h2>My <strong class='color' >Experience</strong></h2>
-								
-							</div>
-							
-							<ul class='timeline' >
-								
-								<li>
-									
-									<div class='timeline-content' >
-										
-										<h4>Sample Experience</h4>
-										
-										<em>
-											<span>Member</span>
-											<span>2013-2016</span>
-										</em>
-										
-										<p>
-This a temporary experience description to be changed later.										</p>
-										
-									</div>
-									
-								</li>
-								
-								<li>
-									
-									<div class='timeline-content' >
-										
-										<h4>Sample Experience</h4>
-										
-										<em>
-											<span>Member</span>
-											<span>2013-2016</span>
-										</em>
-										
-										<p>
-This a temporary experience description to be changed later.										</p>
-										
-									</div>
-									
-								</li>
-								
-								<li>
-									
-									<div class='timeline-content' >
-										
-										<h4>Sample Experience</h4>
-										
-										<em>
-											<span>Member</span>
-											<span>2013-2016</span>
-										</em>
-										
-										<p>
-This a temporary experience description to be changed later.										</p>
-										
-									</div>
-									
-								</li>
-								
-								
-								
-							</ul>
-							
-						</div>
-						
-					</div>
-					
-					<div class='section-block testimonials-block' >
-						
-						<div class='container-fluid' >
-							
-							<div class='section-header' >
-								
-								<h2>My <strong class='color' >Clients</strong></h2>
-								
-							</div>
-							
-							
-							<div class='testimonials-slider' >
-								
-								
-								<div class='testimonial' >
-									
-									<div class='icon' >
-										<i class='ion-quote' ></i>
-									</div>
-									
-									<p>
-This a temporary sample review and to be changed soon!									</p>
-									
-									<div class='author' >
-										<h4>Sample Clients</h4>
-										<span>CEO at Company</span>
-									</div>
-									
-								</div>
-								
-								<div class='testimonial' >
-									
-									<div class='icon' >
-										<i class='ion-quote' ></i>
-									</div>
-									
-									<p>
-This a temporary sample review and to be changed soon!									</p>
-									
-									<div class='author' >
-										<h4>Sample Clients</h4>
-										<span>CEO at Company</span>
-									</div>
-									
-								</div>
-								
-								
-								<div class='testimonial' >
-									
-									<div class='icon' >
-										<i class='ion-quote' ></i>
-									</div>
-									
-									<p>
-This a temporary sample review and to be changed soon!									</p>
-									
-									<div class='author' >
-										<h4>Sample Clients</h4>
-										<span>CEO at Company</span>
-									</div>
-									
-								</div>
-								
-								<div class='testimonial' >
-									
-									<div class='icon' >
-										<i class='ion-quote' ></i>
-									</div>
-									
-									<p>
-This a temporary sample review and to be changed soon!									</p>
-									
-									<div class='author' >
-										<h4>Sample Clients</h4>
-										<span>CEO at Company</span>
-									</div>
-									
-								</div>
-								
-								
-								<div class='testimonial' >
-									
-									<div class='icon' >
-										<i class='ion-quote' ></i>
-									</div>
-									
-									<p>
-This a temporary sample review and to be changed soon!									</p>
-									
-									<div class='author' >
-										<h4>Sample Clients</h4>
-										<span>CEO at Company</span>
-									</div>
-									
-								</div>
-								
-								<div class='testimonial' >
-									
-									<div class='icon' >
-										<i class='ion-quote' ></i>
-									</div>
-									
-									<p>
-This a temporary sample review and to be changed soon!									</p>
-									
-									<div class='author' >
-										<h4>Sample Clients</h4>
-										<span>CEO at Company</span>
-									</div>
-									
-								</div>
-								
-								
-							</div>
-							
-						</div>
-						
-					</div>
-					
-				</section>
-				
+<section id="contact" class="sec">
+  <h2>Let's talk</h2>
+  <p class="note">I reply within a day. Prefer email? <a href="mailto:fahmidfaiyazifaz@yahoo.com">fahmidfaiyazifaz@yahoo.com</a></p>
+  <form id="form" action="https://api.web3forms.com/submit" method="post">
+    <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+    <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+    <label>Name<input name="name" required autocomplete="name"></label>
+    <label>Email<input type="email" name="email" required autocomplete="email"></label>
+    <label class="full">Message<textarea name="message" rows="5" required></textarea></label>
+    <button class="btn solid" type="submit">Send message</button>
+    <p id="status" role="status"></p>
+  </form>
+</section>
+</main>
 
-				<section id='portfolio' class='section portfolio-section border-d' >
-					
-					<div class='section-block portfolio-block' >
-						
-						<div class='container-fluid' >
-							
-							
-							<div class='section-header' >
-								<h2>My <strong class='color' >Works</strong></h2>
-							</div>
-							
-							<ul class='portfolio-filters' >
-								<li>
-									<a href='#' class='active' data-group='all' >
-										All
-									</a>
-								</li>
-								<li>
-									<a href='#' data-group='web' >
-										Web
-									</a>
-								</li>
-								<li>
-									<a href='#' data-group='Design' >
-										Design
-									</a>
-								</li>
-								<li>
-									<a href='#' data-group='Database' >
-										Database
-									</a>
-								</li>
-							</ul>
-							
-							<ul class='portfolio-items' >
-								
-								<li data-groups='["web","Design"]' >
-									<div class='inner' >
-										<img src='img/portfolio/1.jpg' alt>
-										
-										<div class='overlay' >
-											
-											<a href='#popup-1' class='view-project' >
-												View Project
-											</a>
-											
-											<div id='popup-1' class='popup-box zoom-anim-dialog mfp-hide' >
-												<figure>
-													
-													<img src='img/portfolio/1.jpg' alt>
-												
-												</figure>
-												<div class='content' >
-													
-													<h4>WP-Assignment-1</h4>
-													
-													<p>This the first assignment where we evaluated video game websites and the link to the file is given--- <a href="https://docs.google.com/document/d/1DOoxq7YX3zX-mLR3h5WSPJF1gs3jzT1XX-swb8Xg-_I/edit?usp=drivesdk">https://docs.google.com/document/d/1DOoxq7YX3zX-mLR3h5WSPJF1gs3jzT1XX-swb8Xg-_I/edit?usp=drivesdk</a>
-													</p>
-													
-												</div>
-												
-											</div>
-											
-										</div>
-										
-									</div>
-								</li>
-								
-								<li data-groups='["Design","Database"]' >
-									<div class='inner' >
-										<img src='img/portfolio/2.jpg' alt>
-										
-										<div class='overlay' >
-											
-											<a href='#popup-2' class='view-project' >
-												View Project
-											</a>
-											
-											<div id='popup-2' class='popup-box zoom-anim-dialog mfp-hide' >
-												<figure>
-													
-													<img src='img/portfolio/2.jpg' alt>
-												
-												</figure>
-												<div class='content' >
-													
-													<h4>WP-Assignment-2</h4>
-													
-													<p>This is the second assignment and it was an individual task. The github link is given below--													</p>
-													<a href="https://github.com/FaiyazIfaz/WP-Assinment-2">https://github.com/FaiyazIfaz/WP-Assinment-2</a>
-												</div>
-												
-											</div>
-											
-										</div>
-										
-									</div>
-								</li>
-								
-								<li data-groups='["web","Database"]' >
-									<div class='inner' >
-										<img src='img/portfolio/3.jpg' alt>
-										
-										<div class='overlay' >
-											
-											<a href='#popup-3' class='view-project' >
-												View Project
-											</a>
-											
-											<div id='popup-3' class='popup-box zoom-anim-dialog mfp-hide' >
-												<figure>
-													
-													<img src='img/portfolio/3.jpg' alt>
-												
-												</figure>
-												<div class='content' >
-													
-													<h4>Sample Project</h4>
-													
-													<p>This a sample descriptionto be changed later													</p>
-													
-												</div>
-												
-											</div>
-											
-										</div>
-										
-									</div>
-								</li>
-								
-								
-								<li data-groups='["web"]' >
-									<div class='inner' >
-										<img src='img/portfolio/4.jpg' alt>
-										
-										<div class='overlay' >
-											
-											<a href='#popup-4' class='view-project' >
-												View Project
-											</a>
-											
-											<div id='popup-4' class='popup-box zoom-anim-dialog mfp-hide' >
-												<figure>
-													
-													<img src='img/portfolio/4.jpg' alt>
-												
-												</figure>
-												<div class='content' >
-													
-													<h4>Sample Project</h4>
-													
-													<p>This a sample descriptionto be changed later													</p>
-													
-												</div>
-												
-											</div>
-											
-										</div>
-										
-									</div>
-								</li>
-								
-								<li data-groups='["Design"]' >
-									<div class='inner' >
-										<img src='img/portfolio/5.jpg' alt>
-										
-										<div class='overlay' >
-											
-											<a href='#popup-5' class='view-project' >
-												View Project
-											</a>
-											
-											<div id='popup-5' class='popup-box zoom-anim-dialog mfp-hide' >
-												<figure>
-													
-													<img src='img/portfolio/5.jpg' alt>
-												
-												</figure>
-												<div class='content' >
-													
-													<h4>Sample Project</h4>
-													
-													<p>This a sample descriptionto be changed later													</p>
-													
-												</div>
-												
-											</div>
-											
-										</div>
-										
-									</div>
-								</li>
-								
-								<li data-groups='["Database"]' >
-									<div class='inner' >
-										<img src='img/portfolio/6.jpg' alt>
-										
-										<div class='overlay' >
-											
-											<a href='#popup-6' class='view-project' >
-												View Project
-											</a>
-											
-											<div id='popup-6' class='popup-box zoom-anim-dialog mfp-hide' >
-												<figure>
-													
-													<img src='img/portfolio/6.jpg' alt>
-												
-												</figure>
-												<div class='content' >
-													
-													<h4>Sample Project</h4>
-													
-													<p>This a sample descriptionto be changed later													</p>
-													
-												</div>
-												
-											</div>
-											
-										</div>
-										
-									</div>
-								</li>
-								
-							</ul>
-							
-						</div>
-					
-					</div>
-					
-				</section>
-				
-				
-				<section id='contact' class='section contact-section border-d' >
-					
-					<div class='section-block contact-block' >
-						
-						<div class='container-fluid' >
-							
-							<div class='section-header' >
-								<h2>Contact <strong class='color' >Me</strong></h2>
-							</div>
-							
-							
-							<div class='row' >
-							
-								<div class='col-md-8' >
-									
-									<div class='contact-form' >
-									
-										<form id='contact-form' data-toggle='validator' method='post' action='mail.php' >
-										
-											<div id='contact-form-result' ></div>
-										
-											<div class='row' >
-												
-												<div class='col-md-6' >
-													<div class='form-group' >
-														
-														<input type='text' class='form-control' placeholder='Name' name='name' required>
-														<div class='help-block with-errors' ></div>
-														
-													</div>												
-												</div>
-												
-												<div class='col-md-6' >
-													<div class='form-group' >
-														
-														<input type='email' class='form-control' placeholder='Email' name='email' required>
-														<div class='help-block with-errors' ></div>
-													
-													</div>
-												</div>
-												
-											</div>
-											
-											<div class='form-group' >
-												
-												<input type='text' class='form-control' placeholder='Subject' name='subject' required>
-												<div class='help-block with-errors' ></div>
-											
-											</div>
-											
-											<div class='form-group' >
-												
-												<textarea class='form-control' placeholder='Message' name='message' rows='5' required></textarea>
-												<div class='help-block with-errors' ></div>
-												
-											</div>
-											
-											<div class='form-group text-center' >
-												<button type='submit' class='btn-custom btn-color' >
-													Send Message
-												</button>
-											</div>
-											
-										</form>
-										
-									</div>
-									
-									
-								</div>
-								
-								<div class='col-md-4' >
-									
-									<div class='contact-info-icons' >
-										
-										<div class='contact-info' >
-											
-											<i class='ion-ios-location-outline' ></i>
-											
-											<p>
-												13/a Lalkhan Bazar,<br>
-												Chittagong, Bangladesh
-											</p>
-											
-										</div>
-										
-										
-										<div class='contact-info' >
-											
-											<i class='ion-ios-telephone-outline' ></i>
-											
-											<p>
-												(+880) 177-919-7971<br>
-												(+60)  113-906-1496
-											</p>
-											
-										</div>
-										
-										
-										<div class='contact-info' >
-											
-											<i class='ion-android-globe' ></i>
-											
-											<p>
-												fahmid.faiyaz@graduate.utm.my<br>
-												fahmidfaiyazifaz@yahoo.com
-											</p>
-											
-										</div>
-										
-										
-										
-										
-									</div>
-									
-									
-									
-								</div>
-								
-								
-							</div>
-							
-							
-							
-						</div>
-					
-					</div>
-					
-				</section>
-				
-			</div>
-			
-		</div>
-		
-
-		<script src='js/jquery.min.js' ></script>
-		<script src='js/jquery.shuffle.min.js' ></script>
-		<script src='js/owl.carousel.min.js' ></script>
-		<script src='js/jquery.magnific-popup.min.js' ></script>
-		<script src='js/validator.min.js' ></script>
-		<script src='js/script.js' ></script>
-		
-	</body>
+<footer>
+  <span>Mohammed Fahmid Faiyaz Ifaz</span>
+  <span><a href="https://github.com/FaiyazIfaz">GitHub</a> <a href="https://linkedin.com/in/faiyaz-i-58a99bb5">LinkedIn</a></span>
+</footer>
+<script src="js/main.js"></script>
+</body>
 </html>
