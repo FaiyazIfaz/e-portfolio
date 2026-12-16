@@ -25,20 +25,19 @@
 
 <main id="top">
 <section class="hero">
-  <canvas id="scene" aria-hidden="true"></canvas>
+  <canvas id="scene" tabindex="0" role="img" aria-label="Interactive 3D container stack. Drag to rotate. Click or press Enter to open a container and read about the skill inside."></canvas>
   <div class="hero-text">
-  <h1><span>Faiyaz</span><span>Ifaz</span></h1>
-  <p class="lead">Full-stack developer who builds secure React and Firebase apps, wires in LLM APIs, and trains models when the data calls for it.</p>
-  <div class="boxes" aria-label="Highlights">
-    <div class="box red"><b>React + Firebase</b><span>Auth, Functions, Firestore, Hosting</span></div>
-    <div class="box teal"><b>ML intern at FlyRank</b><span>Search ranking models, Jun to Oct 2026</span></div>
-    <div class="box gold"><b>Works 9 to 5 EST</b><span>Monday to Friday, remote from Chattogram</span></div>
+    <h1><span>Faiyaz</span><span>Ifaz</span></h1>
+    <p class="lead">Full-stack developer who builds secure React and Firebase apps, wires in LLM APIs, and trains models when the data calls for it.</p>
+    <div class="cta">
+      <a class="btn solid" href="#contact">Hire me</a>
+      <a class="btn" href="assets/Mohammed_Fahmid_Faiyaz_Ifaz_CV.pdf" download>Download CV</a>
+    </div>
   </div>
-  <div class="cta">
-    <a class="btn solid" href="#contact">Hire me</a>
-    <a class="btn" href="assets/Mohammed_Fahmid_Faiyaz_Ifaz_CV.pdf" download>Download CV</a>
-  </div>
-  </div>
+  <aside class="panel" aria-live="polite">
+    <b id="pt">Drag to spin the stack</b>
+    <span id="pd">Each container holds one of my skills. Click one to open it.</span>
+  </aside>
 </section>
 
 <section id="work" class="sec">
